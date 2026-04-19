@@ -12,7 +12,9 @@ Lista de recursos (links, livros, Q&amp;A) discutidos no canal do Telegram Devop
 
 ## Por onde começar
 
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 - [gutocarvalho](http://gutocarvalho.net/blog/2016/09/06/por-onde-iniciar-os-estudos-sobre-devops/) - Por onde iniciar os estudos sobre Devops?
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline with visual dashboard, one-click install, and auto-update.
 - [origens](http://gutocarvalho.net/blog/2016/06/02/origens-da-cultura-devops/) - Origens da cultura Devops
 - [perguntas comuns](http://gutocarvalho.net/octopress/2015/04/15/perguntas-pontuais-devops/)
 - [quora](https://www.quora.com/What-are-the-best-resources-for-learning-about-DevOps) - What are the best resources for learning about Devops?
