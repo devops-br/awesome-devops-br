@@ -214,6 +214,7 @@ Lista de recursos (links, livros, Q&amp;A) discutidos no canal do Telegram Devop
 - [devops-or-goodops](https://product.voxmedia.com/2012/5/4/5426766/devops-or-goodops) - Devops or Goodops?
 - [for-inclusive-culture-maybe-less-is-more](https://hackernoon.com/for-inclusive-culture-maybe-less-is-more-87b663662cea) - For an Inclusive Culture, Try Working Less
 - [whats-a-service-mesh-and-why-do-i-need-one](https://blog.buoyant.io/2017/04/25/whats-a-service-mesh-and-why-do-i-need-one/) - What's a service mesh? And why do I need one?
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ## Segurança
 
